@@ -52,7 +52,7 @@ A skill progression is acknowledged:
 
 The principles outlined herein were derived through a recursive, AI-assisted diagnostic process. This README serves as a complete and standalone summary of the resulting framework.
 
-A full readable generation log converted to [Wiki](https://github.com/fernicar/Axiomatic_Art/wiki) page is available.
+A pruned readable generation log converted to [Wiki](https://github.com/fernicar/Axiomatic_Art/wiki) and [Markdown](https://github.com/fernicar/Axiomatic_Art/blob/main/Axiomatic_Art_Genesis.md) page are available.
 
 The full, unabridged generation log that documents the step-by-step development of this methodology is available for audit in the file: [`Axiomatic_Art_Genesis.json`](https://github.com/fernicar/Axiomatic_Art/blob/main/Axiomatic_Art_Genesis.json).
 
